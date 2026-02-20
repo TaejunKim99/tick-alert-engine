@@ -1,4 +1,4 @@
-package com.taejun.tick_alert_engine;
+package com.taejun.tickalertengine;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

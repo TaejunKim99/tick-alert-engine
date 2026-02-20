@@ -1,4 +1,4 @@
-package com.taejun.tick_alert_engine;
+package com.taejun.tickalertengine;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

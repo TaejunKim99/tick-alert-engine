@@ -1,0 +1,22 @@
+version: "3.8"
+services:
+  postgres:
+    image: postgres:16
+    container_name: tick-alert-postgres
+    environment:
+      POSTGRES_DB: tickalert
+      POSTGRES_USER: tick
+      POSTGRES_PASSWORD: tickpass
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+    container_name: tick-alert-redis
+    ports:
+      - "6379:6379"
+
+volumes:
+  pgdata:
